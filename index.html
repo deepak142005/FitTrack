@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitTrack - Fitness App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🏋️‍♂️ FitTrack</h1>
+    <p>Your simple fitness tracker and BMI calculator</p>
+  </header>
+
+  <section class="bmi-section">
+    <h2>Calculate Your BMI</h2>
+    <div class="form">
+      <input type="number" id="weight" placeholder="Weight (kg)">
+      <input type="number" id="height" placeholder="Height (cm)">
+      <button onclick="calculateBMI()">Check BMI</button>
+    </div>
+    <p id="result"></p>
+  </section>
+
+  <section class="tips">
+    <h2>Fitness Tips</h2>
+    <ul id="tipsList"></ul>
+  </section>
+
+  <footer>
+    <p>© 2025 FitTrack | Stay Strong 💪</p>
+  </footer>
+
+  <!-- link JS file here -->
+  <script src="script.js"></script>
+</body>
+</html>
